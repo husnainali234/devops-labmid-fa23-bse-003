@@ -6,7 +6,7 @@ const LABELS = {
   url: 'Submission URL',
 };
 
-const REQUIRED_FIELDS = ['name', 'reg_no', 'title', 'url'];
+const REQUIRED_FIELDS = ['name', 'title', 'url'];
 
 function validate(data) {
   const errors = [];
